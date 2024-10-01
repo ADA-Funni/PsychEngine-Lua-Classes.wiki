@@ -26,8 +26,12 @@ function onCreate()
     sprite:add(false)
     sprite:screenCenter('xy')
     sprite:accessProperty('alpha', 0.6, false)
+
+    -- Adding the animations
     sprite:addAnimationByPrefix('animName', 'animPrefix', 24, true)
     sprite:addAnimationByIndices('animName2', 'animPrefix', {0,1,2,3,4,5,6,7,8,9}, 24, true)
+
+    -- Playing the animations
     sprite:playAnim('animName', true, false, 0)
 end
 ```
