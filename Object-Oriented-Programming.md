@@ -27,7 +27,7 @@ Name `YourObject` the name of your script, only uppercase.
 (e.g. if your script is called `"object_oriented_programming"`,
 `YourObject` should be named `ObjectOrientedProgramming`.)
 
-## How to make an object function
+## How to make a function that relies on your object
 
 You're supposed to format it like this:
 
