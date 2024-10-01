@@ -1,5 +1,3 @@
-# Documentation - Lua "Classes" (Psych Engine)
-
 The `lua` folder is basically a LUA library for globals and LUA "classes".
 All of it is run without source code interference in any way.
 
