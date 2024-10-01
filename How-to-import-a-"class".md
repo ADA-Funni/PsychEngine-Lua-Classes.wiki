@@ -1,3 +1,5 @@
+## How to import a "class"
+
 ```lua
 require("mods." .. currentModDirectory .. ".lua.globals")
 ```
