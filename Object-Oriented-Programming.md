@@ -1,4 +1,25 @@
-## How to use OOP (Object Oriented Programming)
+## How to add OOP (Object Oriented Programming) to your "class"
+
+*Big thanks to @voxov_tired for this part.*
+
+```lua
+YourObject = {}
+YourObject.__index = YourObject
+
+--- @param tag string
+--[[
+This function creates your object.
+]]--
+function YourObject.new(tag)
+    local self = setmetatable({}, YourObject)
+
+    self.tag = tag
+
+    -- Code goes here.
+
+    return self
+end
+```
 
 Name `YourObject` the name of your script, only uppercase.
 *Leave `YourObject` blank, it gets filled in when you call `new()`.*
